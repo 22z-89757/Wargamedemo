@@ -1,6 +1,6 @@
 # Wargamedemo · 回合制战棋
 
-基于 Unity 开发的单人回合制战棋原型。指挥小队利用掩体和视线，在有限的行动点内移动、射击或蹲伏。
+基于 Unity 开发的单人回合制战棋原型。
 
 [下载试玩版（Windows / Android）](https://github.com/22z-89757/Wargamedemo/releases/latest)
 
